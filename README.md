@@ -1,16 +1,40 @@
-# React + Vite
+# 🧠 PokéDex Explorer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern React-based web application that lets users explore Pokémon and view their detailed information including names, images, types, abilities, and stats. Data is fetched in real-time from the official [PokéAPI](https://pokeapi.co/). The app is responsive, fast, and designed with a clean UI to give users a seamless experience.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Demo  
+🔗 [View Project](#) *(Add your deployed link here once hosted on Vercel or Netlify)*
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🧰 Tech Stack
+- **Frontend:** React.js, HTML5, CSS3, JavaScript (ES6+)
+- **API:** PokéAPI
+- **Tools & Libraries:** Axios / Fetch API, React Hooks, Git, GitHub
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features
+- 🔍 Search Pokémon by name  
+- 📸 View Pokémon cards with official images  
+- 📋 Displays abilities, stats, and type details  
+- ⚡ Real-time data fetched from PokéAPI  
+- 📱 Fully responsive design  
+
+---
+
+## 🧑‍💻 How to Run Locally
+```bash
+# Clone the repository
+git clone https://github.com/Deeproy007311/Pok-Dex-Explorer.git
+
+# Navigate to the project directory
+cd Pok-Dex-Explorer
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm start
